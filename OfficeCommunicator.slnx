@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OfficeCommunicator.Client/OfficeCommunicator.Client.csproj" />
+  <Project Path="OfficeCommunicator.OCServer/OfficeCommunicator.OCServer.csproj" Id="4c61e5ae-531f-4fd6-9204-53fba5b0e102" />
+</Solution>

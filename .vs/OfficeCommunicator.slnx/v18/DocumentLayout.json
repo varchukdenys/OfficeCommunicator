@@ -1,0 +1,576 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\ocserverstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\ocserverstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\ocserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\ocserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\ocextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\ocextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\occonnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\occonnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\occommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\occommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\command\\cmdchathist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\command\\cmdchathist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\command\\cmduserlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\command\\cmduserlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\command\\cmdregistered.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\command\\cmdregistered.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\command\\cmdoccmmand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\command\\cmdoccmmand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\command\\cmdmesschat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\command\\cmdmesschat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\command\\cmdmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\command\\cmdmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\command\\cmdlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\command\\cmdlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\command\\cmdchatregt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\command\\cmdchatregt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\command\\cmdchatdrop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\command\\cmdchatdrop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\searhcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\searhcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\registerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\registerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\istatuschat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\istatuschat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\ifilteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\ifilteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\chatview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\chatview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\chathistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\chathistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\chatcontactchk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\chatcontactchk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\chatcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\chatcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.client\\addgroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89D00D5-5A28-BC3E-38D1-5D9AFF22505D}|OfficeCommunicator.Client\\OfficeCommunicator.Client.csproj|solutionrelative:officecommunicator.client\\addgroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\proxy\\occommandtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\proxy\\occommandtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\proxy\\ocproxychat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\proxy\\ocproxychat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\proxy\\ocproxycmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\proxy\\ocproxycmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\proxy\\ocproxyresp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\proxy\\ocproxyresp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|c:\\users\\angry\\source\\repos\\officecommunicator\\officecommunicator.ocserver\\proxy\\ocproxymsg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C61E5AE-531F-4FD6-9204-53FBA5B0E102}|OfficeCommunicator.OCServer\\OfficeCommunicator.OCServer.csproj|solutionrelative:officecommunicator.ocserver\\proxy\\ocproxymsg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\appsettings.json",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\appsettings.json",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\appsettings.json",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T17:37:33.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Program.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Program.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Program.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:37:11.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OCServerState.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCServerState.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\OCServerState.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCServerState.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\OCServerState.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:35:21.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OCServer.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCServer.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\OCServer.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCServer.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\OCServer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:35:12.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OCExtension.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCExtension.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\OCExtension.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCExtension.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\OCExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:35:05.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OCConnect.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCConnect.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\OCConnect.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCConnect.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\OCConnect.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:34:47.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OCCommands.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCCommands.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\OCCommands.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\OCCommands.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\OCCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:34:40.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OCProxyResp.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCProxyResp.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Proxy\\OCProxyResp.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCProxyResp.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Proxy\\OCProxyResp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:34:34.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "OCProxyMsg.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCProxyMsg.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Proxy\\OCProxyMsg.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCProxyMsg.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Proxy\\OCProxyMsg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:34:27.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OCProxyCmd.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCProxyCmd.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Proxy\\OCProxyCmd.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCProxyCmd.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Proxy\\OCProxyCmd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:34:17.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OCProxyChat.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCProxyChat.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Proxy\\OCProxyChat.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCProxyChat.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Proxy\\OCProxyChat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:34:07.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OCCommandType.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCCommandType.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Proxy\\OCCommandType.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Proxy\\OCCommandType.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Proxy\\OCCommandType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:33:55.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CmdUSERLIST.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdUSERLIST.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Command\\CmdUSERLIST.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdUSERLIST.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Command\\CmdUSERLIST.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:33:38.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CmdREGISTERED.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdREGISTERED.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Command\\CmdREGISTERED.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdREGISTERED.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Command\\CmdREGISTERED.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:33:30.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CmdOCCmmand.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdOCCmmand.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Command\\CmdOCCmmand.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdOCCmmand.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Command\\CmdOCCmmand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:33:21.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CmdMESSCHAT.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdMESSCHAT.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Command\\CmdMESSCHAT.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdMESSCHAT.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Command\\CmdMESSCHAT.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:31:39.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CmdMESSAGE.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdMESSAGE.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Command\\CmdMESSAGE.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdMESSAGE.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Command\\CmdMESSAGE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:31:26.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CmdLOGIN.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdLOGIN.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Command\\CmdLOGIN.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdLOGIN.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Command\\CmdLOGIN.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwGgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:30:09.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CmdCHATREGT.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdCHATREGT.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Command\\CmdCHATREGT.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdCHATREGT.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Command\\CmdCHATREGT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:29:56.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CmdCHATHIST.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdCHATHIST.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Command\\CmdCHATHIST.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdCHATHIST.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Command\\CmdCHATHIST.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:29:26.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CmdCHATDROP.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdCHATDROP.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.OCServer\\Command\\CmdCHATDROP.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.OCServer\\Command\\CmdCHATDROP.cs",
+              "RelativeToolTip": "OfficeCommunicator.OCServer\\Command\\CmdCHATDROP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:29:22.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SearhContact.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\SearhContact.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\SearhContact.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\SearhContact.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\SearhContact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:29:13.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\RegisterView.xaml.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\RegisterView.xaml.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\RegisterView.xaml.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\RegisterView.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:27:37.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\MainWindow.xaml.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAIwNAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:26:11.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\LoginView.xaml.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\LoginView.xaml.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\LoginView.xaml.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\LoginView.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:25:58.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IStatusChat.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\IStatusChat.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\IStatusChat.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\IStatusChat.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\IStatusChat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:25:53.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IFilterAction.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\IFilterAction.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\IFilterAction.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\IFilterAction.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\IFilterAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:25:46.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChatView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\ChatView.xaml.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\ChatView.xaml.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\ChatView.xaml.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\ChatView.xaml.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAowOIAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:24:03.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChatHistory.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\ChatHistory.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\ChatHistory.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\ChatHistory.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\ChatHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:23:55.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ChatContactChk.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\ChatContactChk.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\ChatContactChk.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\ChatContactChk.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\ChatContactChk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:23:45.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ChatContact.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\ChatContact.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\ChatContact.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\ChatContact.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\ChatContact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:13:54.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\App.xaml.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\App.xaml.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:13:29.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AddGroup.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\AddGroup.xaml.cs",
+              "RelativeDocumentMoniker": "OfficeCommunicator.Client\\AddGroup.xaml.cs",
+              "ToolTip": "C:\\Users\\angry\\source\\repos\\OfficeCommunicator\\OfficeCommunicator.Client\\AddGroup.xaml.cs",
+              "RelativeToolTip": "OfficeCommunicator.Client\\AddGroup.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:12:59.884Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

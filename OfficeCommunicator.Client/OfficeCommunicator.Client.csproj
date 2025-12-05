@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\OfficeCommunicator.OCServer\OCExtension.cs" Link="OCExtension.cs" />
+    <Compile Include="..\OfficeCommunicator.OCServer\Proxy\OCCommandType.cs" Link="Proxy\OCCommandType.cs" />
+    <Compile Include="..\OfficeCommunicator.OCServer\Proxy\OCProxyChat.cs" Link="Proxy\OCProxyChat.cs" />
+    <Compile Include="..\OfficeCommunicator.OCServer\Proxy\OCProxyCmd.cs" Link="Proxy\OCProxyCmd.cs" />
+    <Compile Include="..\OfficeCommunicator.OCServer\Proxy\OCProxyMsg.cs" Link="Proxy\OCProxyMsg.cs" />
+    <Compile Include="..\OfficeCommunicator.OCServer\Proxy\OCProxyResp.cs" Link="Proxy\OCProxyResp.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+</Project>
